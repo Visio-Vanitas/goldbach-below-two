@@ -1,0 +1,7 @@
+'ChenSections.section_three_sharp_under_grh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSections.UpperSharp.upper_proposition_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ChenSections.section_three_sharp_under_grh : ∀ [ChenSections.GeneralizedRiemannHypothesis] (N : ℕ),
+  Even N →
+    4600 ≤ Real.log ↑N →
+      127e-4 * ChenSections.Manuscript.singularSeries N * ↑N / Real.log ↑N ^ 2 <
+        ↑(ChenSections.Manuscript.countedPrimes N).card

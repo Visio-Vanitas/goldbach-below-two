@@ -1,0 +1,4 @@
+import ChenSections.UpperSharp
+#print axioms ChenSections.section_three_sharp_under_grh
+#print axioms ChenSections.UpperSharp.upper_proposition_sharp
+#check @ChenSections.section_three_sharp_under_grh
